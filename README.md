@@ -1,8 +1,10 @@
 # Indian FMCG Equity Research & Valuation
 
-A five-company equity research portfolio combining Excel-based financial modelling, SQL Server analytics and Power BI visualization.
+An independent, self-initiated five-company equity research project combining Excel-based financial modelling, SQL Server analytics and Power BI visualization.
 
 **Coverage:** Hindustan Unilever, ITC, Nestlé India, Varun Beverages and Britannia Industries.
+
+[View the 10-page project presentation (PDF)](05_Project_Presentation/FMCG_Research_Carousel.pdf) · [Explore the financial models](01_Financial_Models) · [Download the Power BI report](04_Power_BI_Dashboard/Consolidated%20Master%20FMCG%20Dashboard.pbix)
 
 ## Research workflow
 
@@ -39,6 +41,10 @@ The DCF outputs are below snapshot prices for all five companies. ITC has the sm
 
 | File | Contents |
 |---|---|
+| [Five Excel financial models](01_Financial_Models) | Company-specific forecasts, financial ratios and valuation schedules |
+| [Master workbook](02_Master_Dataset/Consolidated%20Master%20Workbook%20For%20Dashboard.xlsx) | Consolidated source workbook |
+| [Power BI dashboard](04_Power_BI_Dashboard/Consolidated%20Master%20FMCG%20Dashboard.pbix) | Interactive report (Power BI Desktop required) |
+| [Project presentation](05_Project_Presentation/FMCG_Research_Carousel.pdf) | 10-page visual research summary |
 | [Valuation snapshot](02_Master_Dataset/valuation_snapshot.csv) | Consolidated five-company dataset |
 | [Data dictionary](02_Master_Dataset/DATA_DICTIONARY.md) | Definitions, units and data limitations |
 | [Research findings](07_Research_Insights/RESEARCH_FINDINGS.md) | Company-specific interpretation, sensitivity and source checks |
@@ -46,17 +52,17 @@ The DCF outputs are below snapshot prices for all five companies. ITC has the sm
 | [Database setup](03_SQL_Analysis/01_Create_FMCG_Database.sql) | Reconstructed SQL Server schema and source values |
 | [Analytical queries](03_SQL_Analysis/02_FMCG_Valuation_Queries.sql) | Executive summary view, 12 analytical queries and validation checks |
 
-The original five Excel models, master workbook, Power BI PBIX, presentation PDF/PPTX and selected screenshots are prepared separately and pending upload. 
+The five Excel models, master workbook, Power BI report and PDF presentation are included in the repository. The presentation also includes screenshots of the original work.
 
 ## Reproduce the analysis
 
 - In SQL Server Management Studio, run the database setup script on a fresh project database, then the analytical queries script. The setup script was reconstructed from the consolidated workbook and has not been executed against SQL Server in this environment. Percentages are expressed in percentage points.
-- Once the original workbooks are uploaded, open them in desktop Excel and review formula links and assumptions before recalculation.
-- Once the PBIX is uploaded, open it in Power BI Desktop and update local data source paths or connection settings if prompted. The report has not been refreshed here.
+- Open the original workbooks in desktop Excel and review formula links and assumptions before recalculation.
+- Open the PBIX in Power BI Desktop and update local data source paths or connection settings if prompted. The report has not been refreshed here.
 
 ## Sources and limitations
 
-- Financial data source identified in the project: [Screener.in](https://www.screener.in/). The original valuation sheets include template branding from The Valuation School. Verify permission to redistribute template content, raw market data and all embedded assets before adding the original binary workbooks to this public repository.
+- Financial data source identified in the project: [Screener.in](https://www.screener.in/). The original valuation sheets include template branding from The Valuation School. Third-party template content, raw market data and embedded assets remain subject to their respective owners' terms; redistribution permissions have not been independently verified.
 - The underlying models have not been independently audited. Some market enterprise-value bridges have residuals; the SQL flags these rather than forcing reconciliation. Dashboard aggregation and mixed-unit visuals should be reviewed before relying on the analysis.
 - Market snapshot dates and reporting periods should be checked in the individual source sheets. No live pricing is implied.
 - This is an educational research portfolio, not an investment recommendation. Model-generated BUY/HOLD/SELL labels reflect mechanical thresholds only.
