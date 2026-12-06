@@ -26,11 +26,23 @@ All prices are workbook snapshot values in INR per share, not live quotes. These
 
 The DCF outputs are below snapshot prices for all five companies. ITC has the smallest model-implied downside. Differences between DCF and relative valuation motivate further review of forecast assumptions, terminal growth, capital costs and peer selection.
 
+## Research highlights
+
+- **DCF sensitivity:** independently reproduced the five saved base-case DCF outputs using the forecast cash flows, WACC, terminal growth and equity bridges. A fixed-FCFF stress test varies WACC and terminal growth by ±1 percentage point.
+- **Terminal value:** Varun Beverages derives 88.64% of its discounted operating asset value from terminal value, the highest in the sample.
+- **Profitability:** Nestlé India has the highest reported ROE (75.21%) and ROA (27.60%) in the master dataset.
+- **Source reconciliation:** the individual DCF sheets and master workbook have slightly different reference prices. The master prices are used for the comparative analysis; the price dates require confirmation.
+
+[Read the detailed research findings and sensitivity table](07_Research_Insights/RESEARCH_FINDINGS.md).
+
 ## Repository contents
 
 | File | Contents |
 |---|---|
 | [Valuation snapshot](02_Master_Dataset/valuation_snapshot.csv) | Consolidated five-company dataset |
+| [Data dictionary](02_Master_Dataset/DATA_DICTIONARY.md) | Definitions, units and data limitations |
+| [Research findings](07_Research_Insights/RESEARCH_FINDINGS.md) | Company-specific interpretation, sensitivity and source checks |
+| [DCF sensitivity code](07_Research_Insights/dcf_sensitivity.py) | Reproducible fixed-FCFF stress test in Python 3 |
 | [Database setup](03_SQL_Analysis/01_Create_FMCG_Database.sql) | Reconstructed SQL Server schema and source values |
 | [Analytical queries](03_SQL_Analysis/02_FMCG_Valuation_Queries.sql) | Executive summary view, 12 analytical queries and validation checks |
 
@@ -44,7 +56,7 @@ The original five Excel models, master workbook, Power BI PBIX, presentation PDF
 
 ## Sources and limitations
 
-- Financial data source identified in the project: [Screener.in](https://www.screener.in/). The original valuation sheets include template branding from The Valuation School. Verify permission to redistribute template content, raw market data and all embedded assets before making this repository public.
+- Financial data source identified in the project: [Screener.in](https://www.screener.in/). The original valuation sheets include template branding from The Valuation School. Verify permission to redistribute template content, raw market data and all embedded assets before adding the original binary workbooks to this public repository.
 - The underlying models have not been independently audited. Some market enterprise-value bridges have residuals; the SQL flags these rather than forcing reconciliation. Dashboard aggregation and mixed-unit visuals should be reviewed before relying on the analysis.
 - Market snapshot dates and reporting periods should be checked in the individual source sheets. No live pricing is implied.
 - This is an educational research portfolio, not an investment recommendation. Model-generated BUY/HOLD/SELL labels reflect mechanical thresholds only.
